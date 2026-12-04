@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e467-esr-escrow-lifecycle-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e467-esr-escrow-lifecycle-2026-11-28/",
+   "decision_id": "fd_76ce7b11d4c8412780844271",
+   "ip_flagged": 0,
+   "merkle_root": "1e21b3aecca23fd1c14f540f1726be14ab07af437fb6c76df4ce2f6fadb65a75",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000809",
+   "seal_number": 809,
+   "sealed_at": "2026-11-28T20:12:24Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}
